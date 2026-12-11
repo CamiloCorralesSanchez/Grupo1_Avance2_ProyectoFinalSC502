@@ -23,11 +23,35 @@ $activeSection = match ($currentRoute) {
     <div class="contenedor encabezado-inner">
         <p class="marca">Universidad Fidélitas<small>SC-502 · Gestión académica</small></p>
         <nav>
-            <a class="<?= $activeSection === 'dashboard' ? 'activo' : '' ?>" href="index.php?route=dashboard" <?= $activeSection === 'dashboard' ? 'aria-current="page"' : '' ?>>Inicio</a>
-            <a class="<?= $activeSection === 'asistencia' ? 'activo' : '' ?>" href="index.php?route=asistencia" <?= $activeSection === 'asistencia' ? 'aria-current="page"' : '' ?>>Asistencia</a>
+            <a
+                class="<?= $activeSection === 'dashboard' ? 'activo' : '' ?>"
+                href="index.php?route=dashboard"
+                <?= $activeSection === 'dashboard' ? 'aria-current="page"' : '' ?>
+            >
+                Inicio
+            </a>
+            <a
+                class="<?= $activeSection === 'asistencia' ? 'activo' : '' ?>"
+                href="index.php?route=asistencia"
+                <?= $activeSection === 'asistencia' ? 'aria-current="page"' : '' ?>
+            >
+                Asistencia
+            </a>
             <a class="<?= $activeSection === 'notas' ? 'activo' : '' ?>" href="index.php?route=notas" <?= $activeSection === 'notas' ? 'aria-current="page"' : '' ?>>Notas</a>
-            <a class="<?= $activeSection === 'estudiantes' ? 'activo' : '' ?>" href="index.php?route=estudiantes" <?= $activeSection === 'estudiantes' ? 'aria-current="page"' : '' ?>>Estudiantes</a>
-            <a class="<?= $activeSection === 'reportes' ? 'activo' : '' ?>" href="index.php?route=reportes" <?= $activeSection === 'reportes' ? 'aria-current="page"' : '' ?>>Reportes</a>
+            <a
+                class="<?= $activeSection === 'estudiantes' ? 'activo' : '' ?>"
+                href="index.php?route=estudiantes"
+                <?= $activeSection === 'estudiantes' ? 'aria-current="page"' : '' ?>
+            >
+                Estudiantes
+            </a>
+            <a
+                class="<?= $activeSection === 'reportes' ? 'activo' : '' ?>"
+                href="index.php?route=reportes"
+                <?= $activeSection === 'reportes' ? 'aria-current="page"' : '' ?>
+            >
+                Reportes
+            </a>
             <a class="<?= $activeSection === 'grupos' ? 'activo' : '' ?>" href="index.php?route=grupos" <?= $activeSection === 'grupos' ? 'aria-current="page"' : '' ?>>Grupos</a>
             <a class="nav-salir" href="index.php?route=logout">Salir</a>
         </nav>

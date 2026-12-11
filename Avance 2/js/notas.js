@@ -2,7 +2,7 @@
 let grupoActual = null;
 let estudianteActual = null;
 
- document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () => {
     cargarGrupos();
     document.getElementById("selectGrupo").addEventListener("change", cambiarGrupo);
     document.getElementById("selectEstudiante").addEventListener("change", cambiarEstudiante);
@@ -120,6 +120,22 @@ function guardarNota(evento) {
     ocultarFormulario(); listarNotas(); mensaje(id ? "Calificación actualizada correctamente." : "Calificación registrada correctamente.");
 }
 
-function ocultarFormulario() { document.getElementById("seccionFormulario").hidden = true; }
-function etiquetaCategoria(c) { return ({cotidiano:"Cotidiano", tareas:"Tareas", examenes:"Exámenes"})[c] || c; }
-function mensaje(texto, tipo="exito") { const el=document.getElementById("mensajeGeneral"); el.textContent=texto; el.className=tipo === "error" ? "mensaje-error" : tipo === "aviso" ? "mensaje-aviso" : "mensaje-exito"; }
+function ocultarFormulario() {
+    document.getElementById("seccionFormulario").hidden = true;
+}
+
+function etiquetaCategoria(c) {
+    return {
+        cotidiano: "Cotidiano",
+        tareas: "Tareas",
+        examenes: "Exámenes"
+    }[c] || c;
+}
+
+function mensaje(texto, tipo = "exito") {
+    const el = document.getElementById("mensajeGeneral");
+    el.textContent = texto;
+    el.className = tipo === "error"
+        ? "mensaje-error"
+        : tipo === "aviso" ? "mensaje-aviso" : "mensaje-exito";
+}
