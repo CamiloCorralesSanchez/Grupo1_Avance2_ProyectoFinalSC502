@@ -1,0 +1,28 @@
+<?php
+require_once __DIR__ . '/../app/bootstrap.php';
+header('Content-Type: text/html; charset=UTF-8');
+header('Cache-Control: no-store');
+
+$router = new Router();
+$router->add('GET','login','AuthController','login');
+$router->add('POST','login','AuthController','authenticate');
+$router->add('GET','logout','AuthController','logout');
+$router->add('GET','dashboard','DashboardController','index');
+$router->add('GET','asistencia','AsistenciaController','index');
+$router->add('POST','asistencia-guardar','AsistenciaController','guardar');
+
+$route = $_GET['route'] ?? 'login';
+try {
+    if (!is_string($route)) {
+        throw new InvalidArgumentException('Ruta inválida.');
+    }
+    $router->dispatch($_SERVER['REQUEST_METHOD'],$route);
+} catch (Throwable $exception) {
+    error_log('ProyectoFinal: ' . $exception->getMessage());
+    http_response_code(500);
+    View::render('errors/error',[
+        'title'=>'No fue posible procesar la solicitud',
+        'message'=>'Verifique XAMPP, la base de datos y la configuración de conexión.',
+        'heroTitle'=>'Error',
+    ]);
+}
