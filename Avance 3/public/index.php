@@ -13,6 +13,7 @@ $router->add('POST','asistencia-guardar','AsistenciaController','guardar');
 // Estudiantes
 $router->add('GET','estudiantes','EstudiantesController','index');
 $router->add('GET','estudiante-editar','EstudiantesController','editar');
+$router->add('GET','estudiante-form','EstudiantesController','editar');
 $router->add('POST','estudiante-guardar','EstudiantesController','guardar');
 $router->add('POST','estudiante-eliminar','EstudiantesController','eliminar');
 $router->add('GET','ficha','EstudiantesController','ficha');

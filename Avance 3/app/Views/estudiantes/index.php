@@ -1,7 +1,7 @@
 <div class="tarjeta">
     <div class="tarjeta-cabecera">
         <h2>Lista de estudiantes</h2>
-        <a class="boton boton-primario" href="index.php?route=estudiante-form">Nuevo estudiante</a>
+        <a class="boton boton-primario" href="index.php?route=estudiante-editar">Nuevo estudiante</a>>Nuevo estudiante</a>
     </div>
 
     <div class="tarjeta-cuerpo">
@@ -75,6 +75,6 @@
         </table>
     </div>
 </div>
-<a class="boton" href="index.php?route=dashboard">
+<a class="boton boton-primario" href="./index.php?route=dashboard">
     🏠 Regresar al inicio
 </a>
