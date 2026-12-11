@@ -75,3 +75,6 @@
         </table>
     </div>
 </div>
+<a class="boton" href="index.php?route=dashboard">
+    🏠 Regresar al inicio
+</a>

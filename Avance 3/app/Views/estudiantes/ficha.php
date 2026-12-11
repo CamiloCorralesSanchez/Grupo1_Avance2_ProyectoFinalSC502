@@ -92,6 +92,3 @@
 <a class="boton" href="index.php?route=estudiantes">
     ← Regresar a estudiantes
 </a>
-<a class="boton" href="index.php?route=dashboard">
-    🏠 Regresar al inicio
-</a>
