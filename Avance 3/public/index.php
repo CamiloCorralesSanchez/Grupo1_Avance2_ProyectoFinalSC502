@@ -10,6 +10,13 @@ $router->add('GET','logout','AuthController','logout');
 $router->add('GET','dashboard','DashboardController','index');
 $router->add('GET','asistencia','AsistenciaController','index');
 $router->add('POST','asistencia-guardar','AsistenciaController','guardar');
+// Estudiantes
+$router->add('GET','estudiantes','EstudiantesController','index');
+$router->add('GET','estudiante-editar','EstudiantesController','editar');
+$router->add('POST','estudiante-guardar','EstudiantesController','guardar');
+$router->add('POST','estudiante-eliminar','EstudiantesController','eliminar');
+$router->add('GET','ficha','EstudiantesController','ficha');
+$router->add('POST','alerta','EstudiantesController','alerta');
 
 $route = $_GET['route'] ?? 'login';
 try {
