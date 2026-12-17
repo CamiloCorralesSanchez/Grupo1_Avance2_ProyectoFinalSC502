@@ -19,7 +19,7 @@ final class AcademicModel extends AppModel
     public function guardarGrupo(array $data, int $usuarioId): void
     {
         $pesos = (float)$data['peso_cotidiano'] + (float)$data['peso_tareas'] + (float)$data['peso_examenes'];
-        if ($pesos !== 100.0) {
+        if (abs($pesos - 100) > 0.00001) {
             throw new InvalidArgumentException('Los pesos deben sumar 100%.');
         }
         if (!empty($data['id'])) {
