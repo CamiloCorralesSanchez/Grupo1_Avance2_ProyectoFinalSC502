@@ -19,6 +19,14 @@ $router->add('POST','estudiante-eliminar','EstudiantesController','eliminar');
 $router->add('GET','ficha','EstudiantesController','ficha');
 $router->add('POST','alerta','EstudiantesController','alerta');
 
+// Grupos
+$router->add('GET','grupos','GruposController','index');
+$router->add('POST','grupo-guardar','GruposController','guardar');
+$router->add('POST','grupo-eliminar','GruposController','eliminar');
+
+// Reportes
+$router->add('GET','reportes','ReportesController','index');
+
 $route = $_GET['route'] ?? 'login';
 try {
     if (!is_string($route)) {
